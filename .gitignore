@@ -1,0 +1,24 @@
+# ==========================================================
+# Arquivos e pastas que NÃO devem ir para o repositório Git
+# ==========================================================
+
+# Chaves e segredos — NUNCA versionar o .env (contém a API key real)
+.env
+
+# Ambiente virtual do Python
+venv/
+.venv/
+env/
+
+# Cache e bytecode do Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Configurações de IDE / editor
+.vscode/
+.idea/
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db

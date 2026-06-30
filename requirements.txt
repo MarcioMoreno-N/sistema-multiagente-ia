@@ -1,0 +1,12 @@
+# Dependências do projeto
+# Instale com:  pip install -r requirements.txt
+
+# SDK oficial do Google para a API Gemini (biblioteca "google-genai", o pacote novo/atual)
+google-genai>=1.0.0
+
+# Lê variáveis de ambiente a partir do arquivo .env (para guardar a chave com segurança)
+python-dotenv>=1.0.0
+
+# ---- Dependências de teste (desenvolvimento) ----
+# Framework de testes unitários. Rode os testes com o comando:  pytest
+pytest>=8.0.0
